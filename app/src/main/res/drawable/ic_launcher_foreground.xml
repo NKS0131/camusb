@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 写真フレーム -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 h40 a4,4 0 0 1 4,4 v24 a4,4 0 0 1 -4,4 h-40 a4,4 0 0 1 -4,-4 v-24 a4,4 0 0 1 4,-4 z" />
+    <!-- 山 -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M34,54 L46,42 L54,50 L60,44 L74,54 z" />
+    <!-- 太陽 -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M39.5,35 a3.5,3.5 0 1 0 7,0 a3.5,3.5 0 1 0 -7,0 z" />
+    <!-- 下向き矢印 -->
+    <path
+        android:pathData="M54,62 L54,72 M48,67 L54,73 L60,67"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- ドライブ -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,78 h36 a4,4 0 0 1 0,8 h-36 a4,4 0 0 1 0,-8 z" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M68.2,82 a1.8,1.8 0 1 0 3.6,0 a1.8,1.8 0 1 0 -3.6,0 z" />
+</vector>
